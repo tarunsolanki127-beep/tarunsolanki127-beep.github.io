@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ReasonPlay — Gamified Logical Reasoning &amp; Daily GK App</title>
+    <meta
+      name="description"
+      content="Master 12 high-yield competitive exam reasoning chapters through interactive drag-and-drop visual molds, 4-language voiceover, and Daily GK/Economy PDFs."
+    />
+    <style>
+      :root {
+        --bg: #080d1a;
+        --card: #131d35;
+        --border: #26365e;
+        --fg: #f1f5ff;
+        --muted: #a3b3d6;
+        --accent: #6366f1;
+        --emerald: #22c55e;
+        --gold: #f59e0b;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: radial-gradient(circle at 50% 0%, #172146 0%, var(--bg) 60%);
+        color: var(--fg);
+        min-height: 100vh;
+        line-height: 1.6;
+      }
+      .wrap {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 40px 20px 60px;
+      }
+      .hero {
+        background: linear-gradient(145deg, rgba(99,102,241,0.22), rgba(19,29,53,0.92));
+        border: 1px solid rgba(129,140,248,0.45);
+        border-radius: 28px;
+        padding: 36px 24px;
+        text-align: center;
+      }
+      .badge {
+        display: inline-block;
+        padding: 5px 14px;
+        border-radius: 999px;
+        background: rgba(34,197,94,0.16);
+        border: 1px solid rgba(34,197,94,0.5);
+        color: #86efac;
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.04em;
+        margin-bottom: 14px;
+      }
+      h1 {
+        margin: 0 0 10px;
+        font-size: 34px;
+        font-weight: 900;
+        letter-spacing: -0.02em;
+      }
+      .sub {
+        color: var(--muted);
+        max-width: 560px;
+        margin: 0 auto 24px;
+        font-size: 15px;
+      }
+      .cta {
+        display: inline-block;
+        padding: 14px 28px;
+        border-radius: 14px;
+        background: linear-gradient(135deg, #4f46e5, #7c3aed);
+        color: #ffffff;
+        font-weight: 800;
+        text-decoration: none;
+        font-size: 15px;
+        box-shadow: 0 10px 28px rgba(79,70,229,0.4);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 14px;
+        margin-top: 26px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 18px;
+      }
+      .card h3 {
+        margin: 0 0 6px;
+        font-size: 15px;
+        color: #c7d2fe;
+      }
+      .card p {
+        margin: 0;
+        font-size: 13.5px;
+        color: var(--muted);
+      }
+      footer {
+        margin-top: 34px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border);
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 12px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      footer a {
+        color: #93a5ff;
+        text-decoration: none;
+        font-weight: 700;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <span class="badge">12 CHAPTERS · 1,800 EXAM SETS · 4 LANGUAGES</span>
+        <h1>ReasonPlay</h1>
+        <p class="sub">
+          Turn competitive exam Logical Reasoning (SSC, IBPS/SBI, RRB, GPSC, CAT/CSAT) into hands-on visual games — plus Daily Morning GK, GA &amp; Economy PDFs.
+        </p>
+        <a
+          class="cta"
+          href="https://play.google.com/store/apps/details?id=com.reasonplay.app"
+          target="_blank"
+          rel="noopener"
+        >
+          Get ReasonPlay on Google Play
+        </a>
+      </section>
+
+      <section class="grid">
+        <div class="card">
+          <h3>Interactive Visual Molds</h3>
+          <p>Seat characters around tables, build 3-gen family trees, paint Venn diagrams, and slide inequality gates.</p>
+        </div>
+        <div class="card">
+          <h3>EN · हिंदी · ગુજરાતી · Hinglish</h3>
+          <p>Concept documentaries, priority-order coaching, and step-by-step official answer sheets with voiceover.</p>
+        </div>
+        <div class="card">
+          <h3>Daily Pulse GK &amp; Economy</h3>
+          <p>Structured 1:00 AM – 12:00 PM IST RBI, SBI, Schemes &amp; National news digests with 5-Q revision quiz and branded PDF.</p>
+        </div>
+      </section>
+
+      <footer>
+        <div>Developer Name: <strong>Tarunkumar Solanki</strong></div>
+        <div>
+          <a href="./privacy-policy.html">Privacy Policy</a> &nbsp;·&nbsp;
+          <a href="./app-ads.txt">app-ads.txt</a> &nbsp;·&nbsp;
+          <a href="./daily/latest.json">Daily GK Feed</a>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

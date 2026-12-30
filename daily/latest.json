@@ -1,0 +1,236 @@
+{
+  "id": "dp_2026_12_30",
+  "isoDate": "2026-12-30",
+  "dateLabel": "30 Dec 2026",
+  "windowLabel": "1:00 AM – 12:00 PM IST",
+  "issueTag": "Morning Exam Digest • Verified Starter Edition",
+  "sections": [
+    {
+      "id": "headlines",
+      "number": 1,
+      "title": "Top 5 Morning Headlines",
+      "shortLabel": "Headlines",
+      "accentHex": "#4f46e5",
+      "items": [
+        {
+          "headline": "RBI releases Financial Stability & Digital Payments Review Framework",
+          "bullets": [
+            "Highlights resilience of Scheduled Commercial Banks (SCBs) across asset quality and capital adequacy.",
+            "Reiterates continuous monitoring of UPI ecosystem security and fraud mitigation."
+          ],
+          "examTip": "Auto-updated daily at 12:05 PM IST via GitHub Actions Daily GK Agent."
+        },
+        {
+          "headline": "SBI expands green financing push for MSME solar rooftop adoption",
+          "bullets": [
+            "Targets faster collateral-light credit appraisal for small manufacturing units."
+          ]
+        },
+        {
+          "headline": "DPIIT reviews monthly industrial output and logistics corridor milestones",
+          "bullets": [
+            "Tracks progress on multimodal cargo terminals under PM Gati Shakti."
+          ]
+        },
+        {
+          "headline": "India & partner nations hold morning working-group talks on digital trade",
+          "bullets": [
+            "Focuses on cross-border fast payment rails and paperless customs standards."
+          ]
+        },
+        {
+          "headline": "ISRO completes ground checkout review for upcoming orbital launch window",
+          "bullets": [
+            "Mission integration milestones proceed on schedule at Sriharikota."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rbi_banking",
+      "number": 2,
+      "title": "RBI, Banking & Finance",
+      "shortLabel": "RBI / Bank",
+      "accentHex": "#0284c7",
+      "items": [
+        {
+          "headline": "Reserve Bank of India (RBI) Regulatory Focus",
+          "bullets": [
+            "Key policy tools to remember: Repo Rate, SDF (Standing Deposit Facility), MSF, CRR, and SLR.",
+            "Priority Sector Lending (PSL) norm for domestic SCBs stands at 40% of ANBC or CEOBE (whichever is higher).",
+            "Deposit Insurance coverage under DICGC covers up to Rs. 5 lakh per depositor per bank (principal + interest)."
+          ],
+          "examTip": "Frequently asked in IBPS PO, SBI Clerk & RBI Grade B Prelims/Mains."
+        },
+        {
+          "headline": "State Bank of India (SBI) & PSB Digital Inclusion",
+          "bullets": [
+            "SBI leads domestic branch and ATM reach, integrating YONO digital journeys for retail & agri credit.",
+            "NPCI manages UPI, IMPS, RuPay, FASTag, and Bharat BillPay (BBPS) national payment systems."
+          ]
+        },
+        {
+          "headline": "SEBI, IRDAI & NABARD Key Pillars",
+          "bullets": [
+            "SEBI regulates capital markets (established 1988, statutory status 1992).",
+            "NABARD supports rural infrastructure & refinance (established 12 July 1982 on B. Sivaraman Committee recommendation)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "number": 3,
+      "title": "Economy & Markets",
+      "shortLabel": "Economy",
+      "accentHex": "#059669",
+      "items": [
+        {
+          "headline": "Macro Indicators Revision Sheet",
+          "bullets": [
+            "CPI (Consumer Price Index) measures retail inflation and is published by NSO (MoSPI); RBI targets 4% (+/- 2%).",
+            "WPI (Wholesale Price Index) measures producer-level price shifts and is released by Office of Economic Adviser (DPIIT).",
+            "GST Council is chaired by the Union Finance Minister under Article 279A of the Constitution."
+          ],
+          "examTip": "Always note the base year & publishing ministry for CPI vs WPI questions!"
+        },
+        {
+          "headline": "Foreign Exchange & Fiscal Metrics",
+          "bullets": [
+            "India's Forex Reserves comprise: FCA (Foreign Currency Assets), Gold, SDRs, and Reserve Tranche Position with IMF.",
+            "Primary Deficit = Fiscal Deficit minus Interest Payments."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "national_schemes",
+      "number": 4,
+      "title": "National News & Government Schemes",
+      "shortLabel": "Schemes",
+      "accentHex": "#d97706",
+      "items": [
+        {
+          "headline": "High-Yield Flagship Schemes Quick Table",
+          "bullets": [
+            "PMJDY (Pradhan Mantri Jan Dhan Yojana): Launched 28 Aug 2014 — Ministry of Finance (Financial Inclusion).",
+            "PM-KISAN: Rs. 6,000/year in 3 equal installments — Ministry of Agriculture & Farmers Welfare.",
+            "PM Surya Ghar Muft Bijli Yojana: Supports residential rooftop solar adoption — Ministry of New & Renewable Energy.",
+            "Ayushman Bharat (PM-JAY): Rs. 5 lakh/family/year health cover — Ministry of Health & Family Welfare."
+          ],
+          "examTip": "Schemes questions test 4 facts: Launch Year, Ministry, Benefit/Outlay, and Target Group."
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "number": 5,
+      "title": "International Affairs",
+      "shortLabel": "World",
+      "accentHex": "#7c3aed",
+      "items": [
+        {
+          "headline": "Global Multilateral Institutions Snapshot",
+          "bullets": [
+            "IMF & World Bank HQ: Washington, D.C., USA (Bretton Woods Twins, 1944).",
+            "New Development Bank (NDB / BRICS Bank) HQ: Shanghai, China.",
+            "Asian Development Bank (ADB) HQ: Mandaluyong (Manila), Philippines."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "number": 6,
+      "title": "Major Institutions & Committees",
+      "shortLabel": "Institutions",
+      "accentHex": "#0d9488",
+      "items": [
+        {
+          "headline": "Constitutional & Statutory Bodies of India",
+          "bullets": [
+            "Election Commission of India: Article 324 (Constitutional body).",
+            "Finance Commission of India: Article 280 (appointed every 5 years by the President).",
+            "Comptroller and Auditor General (CAG): Article 148.",
+            "NITI Aayog: Formed 1 Jan 2015 (replaced Planning Commission); Chairperson is the Prime Minister."
+          ],
+          "examTip": "Article numbers for EC, FC, CAG, and GST Council appear in almost every SSC/GPSC exam."
+        }
+      ]
+    },
+    {
+      "id": "awards_sports",
+      "number": 7,
+      "title": "Awards, Appointments, Sports & Indices",
+      "shortLabel": "Awards",
+      "accentHex": "#db2777",
+      "items": [
+        {
+          "headline": "Exam Tracking Checklist for Rankings & Sports",
+          "bullets": [
+            "For every Global Index, always record 3 facts: India's Rank, #1 Country, and Publishing Organization.",
+            "For every Appointment, note the exact successor name + institution HQ.",
+            "For major Sports Tournaments, note Winner, Runner-Up, Host Venue, and Next Edition Year."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "static_gk",
+      "number": 8,
+      "title": "Important Days & Static GK Link",
+      "shortLabel": "Static GK",
+      "accentHex": "#ea580c",
+      "items": [
+        {
+          "headline": "Key Institution Founding Years & Headquarters",
+          "bullets": [
+            "RBI: Founded 1 April 1935 (Act 1934), Nationalised 1 Jan 1949 | HQ: Mumbai.",
+            "SBI: Imperial Bank converted to SBI on 1 July 1955 | HQ: Mumbai.",
+            "ISRO: Founded 15 August 1969 | HQ: Bengaluru.",
+            "DRDO: Founded 1958 | HQ: New Delhi.",
+            "SIDBI: Founded 2 April 1990 | HQ: Lucknow."
+          ],
+          "examTip": "Notice SIDBI's HQ is Lucknow (common trick option vs Mumbai/New Delhi!)."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dpq_1",
+      "question": "Which Article of the Indian Constitution provides for the GST Council?",
+      "options": ["Article 263", "Article 279A", "Article 280", "Article 324"],
+      "answerIndex": 1,
+      "explanation": "Article 279A establishes the GST Council, chaired by the Union Finance Minister."
+    },
+    {
+      "id": "dpq_2",
+      "question": "Where is the headquarters of SIDBI (Small Industries Development Bank of India)?",
+      "options": ["Mumbai", "New Delhi", "Lucknow", "Hyderabad"],
+      "answerIndex": 2,
+      "explanation": "SIDBI was founded on 2 April 1990 and is headquartered in Lucknow, Uttar Pradesh."
+    },
+    {
+      "id": "dpq_3",
+      "question": "What is the maximum DICGC deposit insurance coverage per depositor per bank?",
+      "options": ["Rs. 1 Lakh", "Rs. 2 Lakh", "Rs. 5 Lakh", "Rs. 10 Lakh"],
+      "answerIndex": 2,
+      "explanation": "DICGC insures up to Rs. 5 lakh (principal + interest combined) per depositor per bank."
+    },
+    {
+      "id": "dpq_4",
+      "question": "NABARD was established in 1982 on the recommendation of which committee?",
+      "options": ["Narasimham Committee", "B. Sivaraman Committee", "Urjit Patel Committee", "Rangarajan Committee"],
+      "answerIndex": 1,
+      "explanation": "NABARD (12 July 1982) was formed on the B. Sivaraman Committee (CRAFICARD) recommendation."
+    },
+    {
+      "id": "dpq_5",
+      "question": "What is the standard Priority Sector Lending (PSL) target for domestic Scheduled Commercial Banks?",
+      "options": ["25%", "32%", "40%", "50%"],
+      "answerIndex": 2,
+      "explanation": "Domestic SCBs must lend 40% of ANBC or CEOBE (whichever is higher) to priority sectors."
+    }
+  ]
+}
