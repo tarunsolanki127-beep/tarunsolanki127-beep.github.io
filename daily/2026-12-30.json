@@ -1,0 +1,247 @@
+{
+  "id": "dp_2026_12_30",
+  "isoDate": "2026-12-30",
+  "dateLabel": "30 Dec 2026",
+  "windowLabel": "1:00 AM – 12:00 PM IST",
+  "issueTag": "Morning Exam Digest - 30 Dec 2026",
+  "sections": [
+    {
+      "id": "headlines",
+      "number": 1,
+      "title": "Top 5 Morning Headlines",
+      "shortLabel": "Headlines",
+      "accentHex": "#4f46e5",
+      "items": [
+        {
+          "headline": "RBI Releases Financial Stability Report (December 2026)",
+          "bullets": [
+            "The Reserve Bank of India released the December 2026 edition of the Financial Stability Report (FSR).",
+            "Reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on financial system resilience."
+          ],
+          "examTip": "Remember that the FSR is published biannually by the RBI and assesses systemic risks to the Indian financial sector."
+        },
+        {
+          "headline": "RBI Conducts 14-day Variable Rate Repo (VRR) Auction",
+          "bullets": [
+            "RBI conducted a 14-day VRR auction for a notified amount of Rs. 1,50,000 crore on December 30, 2026.",
+            "Total bids received and allotted stood at Rs. 84,625 crore at a cut-off and weighted average rate of 6.01 percent."
+          ],
+          "examTip": "VRR auctions are liquidity management tools used by the RBI to absorb or inject liquidity from the banking system."
+        },
+        {
+          "headline": "Treasury Bills Auction Results Released by RBI",
+          "bullets": [
+            "RBI published auction results for 91-Day, 182-Day, and 364-Day T-Bills with notified amounts of Rs. 8,000 cr, Rs. 8,000 cr, and Rs. 7,000 cr respectively.",
+            "Implicit yields at cut-off prices were recorded at 6.0870 percent (91-Day), 6.6192 percent (182-Day), and 6.7087 percent (364-Day)."
+          ],
+          "examTip": "T-Bills are short-term money market instruments issued by the Government of India and managed by the RBI."
+        },
+        {
+          "headline": "RBI Imposes Monetary Penalties on Multiple Co-operative Banks",
+          "bullets": [
+            "Penalties imposed on Shri Chatrapati Shivaji Maharaj Sahakari Bank (Rs. 15 lakh), Sree Harihareshwara Urban Co-operative Bank (Rs. 10 lakh).",
+            "Penalties also levied on Aroodh Jyoti Pattana Sahakara Bank (Rs. 5 lakh) and The Belagavi District Central Co-operative Bank (Rs. 35 lakh) for statutory non-compliances."
+          ],
+          "examTip": "Co-operative banks in India are regulated by RBI under the Banking Regulation Act, 1949 (As Applicable to Co-operative Societies)."
+        },
+        {
+          "headline": "SEBI Issues New Regulatory Frameworks and Recovery Notices",
+          "bullets": [
+            "SEBI issued the Advertisement Code for Online Bond Platform Providers (OBPPs).",
+            "Issued multiple recovery certificates, attachment notices, and amended Foreign Portfolio Investors (FPI) Regulations."
+          ],
+          "examTip": "SEBI regulates the securities market in India and operates under the SEBI Act, 1992."
+        }
+      ]
+    },
+    {
+      "id": "rbi_banking",
+      "number": 2,
+      "title": "RBI, Banking & Finance",
+      "shortLabel": "RBI / Bank",
+      "accentHex": "#0284c7",
+      "items": [
+        {
+          "headline": "Digital Banking Channels Authorisation Amendment Directions Issued",
+          "bullets": [
+            "RBI issued amendment directions for Digital Banking Channels Authorisation across Commercial Banks, Small Finance Banks, Payments Banks, Regional Rural Banks, Urban and Rural Co-operative Banks.",
+            "Aimed at streamlining digital banking expansion and security compliance across diverse banking tiers."
+          ],
+          "examTip": "Payment banks and small finance banks are classified as differentiated banks in India."
+        },
+        {
+          "headline": "Money Market Operations Data Released for December 29, 2026",
+          "bullets": [
+            "Overnight segment total volume stood at Rs. 6,60,377.97 crore with a weighted average rate of 5.94 percent.",
+            "Triparty Repo volume recorded Rs. 4,70,534.05 crore at a weighted average rate of 5.90 percent."
+          ],
+          "examTip": "Triparty Repo (TREP) is a type of repo contract where a third agent (CCIL) intervenes between the buyer and seller."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "number": 3,
+      "title": "Economy & Markets",
+      "shortLabel": "Economy",
+      "accentHex": "#059669",
+      "items": [
+        {
+          "headline": "T-Bill Yields and Government Borrowing Dynamics",
+          "bullets": [
+            "The implicit yields for 91-day, 182-day, and 364-day Treasury bills settled around 6.09 percent to 6.71 percent.",
+            "Reflects short-term liquidity absorption trends and monetary policy stance expectations in the money market."
+          ],
+          "examTip": "Treasury bills do not carry interest; they are issued at a discount and redeemed at face value."
+        }
+      ]
+    },
+    {
+      "id": "national_schemes",
+      "number": 4,
+      "title": "National News & Government Schemes",
+      "shortLabel": "Schemes",
+      "accentHex": "#d97706",
+      "items": [
+        {
+          "headline": "Implementation Guidelines Issued for Government Sponsored Schemes",
+          "bullets": [
+            "RBI issued circular FIDD.CO.GSSD.BC.No.14/09.09.01/2026-27 regarding the implementation of Government Sponsored Schemes to all commercial and co-operative banks.",
+            "Focuses on credit delivery, target achievement, and priority sector lending alignment."
+          ],
+          "examTip": "FIDD stands for Financial Inclusion and Development Department within the Reserve Bank of India."
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "number": 5,
+      "title": "International Affairs",
+      "shortLabel": "World",
+      "accentHex": "#7c3aed",
+      "items": [
+        {
+          "headline": "Cross-Border Transactions and Customer Service Frameworks",
+          "bullets": [
+            "RBI updated guidelines under Foreign Exchange Management Act (FEMA) for Authorised Persons regarding customer service in cross-border transactions.",
+            "Ensures seamless export and import settlements and adherence to international remittance norms."
+          ],
+          "examTip": "FEMA replaced FERA in the year 2000 and governs foreign exchange transactions in India."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "number": 6,
+      "title": "Major Institutions & Committees",
+      "shortLabel": "Institutions",
+      "accentHex": "#0d9488",
+      "items": [
+        {
+          "headline": "FSDC Sub-Committee Review via Financial Stability Report",
+          "bullets": [
+            "The Financial Stability and Development Council (FSDC) Sub-Committee reviewed macro-prudential parameters and risk factors across banks and non-banking financial companies.",
+            "The Union Finance Minister heads the apex FSDC, while the RBI Governor chairs its sub-committee."
+          ],
+          "examTip": "FSDC was set up in December 2010 on the recommendation of the Raghuram Rajan Committee."
+        }
+      ]
+    },
+    {
+      "id": "awards_sports",
+      "number": 7,
+      "title": "Awards, Appointments, Sports & Indices",
+      "shortLabel": "Awards",
+      "accentHex": "#db2777",
+      "items": [
+        {
+          "headline": "SEBI Amends Employees' Service Regulations and FPI Norms",
+          "bullets": [
+            "SEBI notified the Employees' Service (Third Amendment) Regulations, 2026.",
+            "Carried out comprehensive amendments to Foreign Portfolio Investors (FPI) Regulations, 2019."
+          ],
+          "examTip": "FPI allows global investors to purchase stocks and other financial assets in foreign countries."
+        }
+      ]
+    },
+    {
+      "id": "static_gk",
+      "number": 8,
+      "title": "Important Days & Static GK Link",
+      "shortLabel": "Static GK",
+      "accentHex": "#ea580c",
+      "items": [
+        {
+          "headline": "Understanding Variable Rate Repo (VRR) and LAF",
+          "bullets": [
+            "The Liquidity Adjustment Facility (LAF) comprises Repo and Reverse Repo operations conducted by the RBI.",
+            "VRR auctions are deployed when the central bank wants to manage liquidity more flexibly than fixed-rate repo windows."
+          ],
+          "examTip": "Repo rate is the rate at which the central bank lends money to commercial banks in the event of any shortfall of funds."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dpq_1",
+      "question": "The Financial Stability Report (FSR) is published by which institution?",
+      "options": [
+        "SEBI",
+        "Reserve Bank of India",
+        "NITI Aayog",
+        "Ministry of Finance"
+      ],
+      "answerIndex": 1,
+      "explanation": "The RBI releases the Financial Stability Report biannually to assess the resilience of the Indian financial system."
+    },
+    {
+      "id": "dpq_2",
+      "question": "What was the notified amount for the 14-day Variable Rate Repo (VRR) auction conducted by the RBI on December 30, 2026?",
+      "options": [
+        "Rs. 50,000 crore",
+        "Rs. 1,00,000 crore",
+        "Rs. 1,50,000 crore",
+        "Rs. 2,00,000 crore"
+      ],
+      "answerIndex": 2,
+      "explanation": "The RBI conducted the 14-day VRR auction for a notified amount of Rs. 1,50,000 crore."
+    },
+    {
+      "id": "dpq_3",
+      "question": "Which of the following instruments is NOT a money market instrument in India?",
+      "options": [
+        "Treasury Bills",
+        "Certificate of Deposit",
+        "Dated Government Securities",
+        "Commercial Paper"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dated Government Securities are long-term debt instruments, whereas T-Bills, CDs, and CPs are money market instruments."
+    },
+    {
+      "id": "dpq_4",
+      "question": "Who chairs the Sub-Committee of the Financial Stability and Development Council (FSDC)?",
+      "options": [
+        "Union Finance Minister",
+        "Governor of the Reserve Bank of India",
+        "Chief Economic Advisor",
+        "SEBI Chairman"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Governor of the Reserve Bank of India chairs the FSDC Sub-Committee, while the apex FSDC is chaired by the Finance Minister."
+    },
+    {
+      "id": "dpq_5",
+      "question": "What does OBPP stand for in the context of recent SEBI guidelines and advertisements code?",
+      "options": [
+        "Online Bond Platform Providers",
+        "Open Banking Payment Protocol",
+        "Overseas Borrowing Portfolio Procedures",
+        "Optional Business Plan Policy"
+      ],
+      "answerIndex": 0,
+      "explanation": "OBPP stands for Online Bond Platform Providers, for which SEBI issued an advertisement code."
+    }
+  ]
+}

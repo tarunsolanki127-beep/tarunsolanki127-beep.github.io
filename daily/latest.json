@@ -3,7 +3,7 @@
   "isoDate": "2026-12-30",
   "dateLabel": "30 Dec 2026",
   "windowLabel": "1:00 AM – 12:00 PM IST",
-  "issueTag": "Morning Exam Digest • Verified Starter Edition",
+  "issueTag": "Morning Exam Digest - 30 Dec 2026",
   "sections": [
     {
       "id": "headlines",
@@ -13,36 +13,44 @@
       "accentHex": "#4f46e5",
       "items": [
         {
-          "headline": "RBI releases Financial Stability & Digital Payments Review Framework",
+          "headline": "RBI Releases Financial Stability Report (December 2026)",
           "bullets": [
-            "Highlights resilience of Scheduled Commercial Banks (SCBs) across asset quality and capital adequacy.",
-            "Reiterates continuous monitoring of UPI ecosystem security and fraud mitigation."
+            "The Reserve Bank of India released the December 2026 edition of the Financial Stability Report (FSR).",
+            "Reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on financial system resilience."
           ],
-          "examTip": "Auto-updated daily at 12:05 PM IST via GitHub Actions Daily GK Agent."
+          "examTip": "Remember that the FSR is published biannually by the RBI and assesses systemic risks to the Indian financial sector."
         },
         {
-          "headline": "SBI expands green financing push for MSME solar rooftop adoption",
+          "headline": "RBI Conducts 14-day Variable Rate Repo (VRR) Auction",
           "bullets": [
-            "Targets faster collateral-light credit appraisal for small manufacturing units."
-          ]
+            "RBI conducted a 14-day VRR auction for a notified amount of Rs. 1,50,000 crore on December 30, 2026.",
+            "Total bids received and allotted stood at Rs. 84,625 crore at a cut-off and weighted average rate of 6.01 percent."
+          ],
+          "examTip": "VRR auctions are liquidity management tools used by the RBI to absorb or inject liquidity from the banking system."
         },
         {
-          "headline": "DPIIT reviews monthly industrial output and logistics corridor milestones",
+          "headline": "Treasury Bills Auction Results Released by RBI",
           "bullets": [
-            "Tracks progress on multimodal cargo terminals under PM Gati Shakti."
-          ]
+            "RBI published auction results for 91-Day, 182-Day, and 364-Day T-Bills with notified amounts of Rs. 8,000 cr, Rs. 8,000 cr, and Rs. 7,000 cr respectively.",
+            "Implicit yields at cut-off prices were recorded at 6.0870 percent (91-Day), 6.6192 percent (182-Day), and 6.7087 percent (364-Day)."
+          ],
+          "examTip": "T-Bills are short-term money market instruments issued by the Government of India and managed by the RBI."
         },
         {
-          "headline": "India & partner nations hold morning working-group talks on digital trade",
+          "headline": "RBI Imposes Monetary Penalties on Multiple Co-operative Banks",
           "bullets": [
-            "Focuses on cross-border fast payment rails and paperless customs standards."
-          ]
+            "Penalties imposed on Shri Chatrapati Shivaji Maharaj Sahakari Bank (Rs. 15 lakh), Sree Harihareshwara Urban Co-operative Bank (Rs. 10 lakh).",
+            "Penalties also levied on Aroodh Jyoti Pattana Sahakara Bank (Rs. 5 lakh) and The Belagavi District Central Co-operative Bank (Rs. 35 lakh) for statutory non-compliances."
+          ],
+          "examTip": "Co-operative banks in India are regulated by RBI under the Banking Regulation Act, 1949 (As Applicable to Co-operative Societies)."
         },
         {
-          "headline": "ISRO completes ground checkout review for upcoming orbital launch window",
+          "headline": "SEBI Issues New Regulatory Frameworks and Recovery Notices",
           "bullets": [
-            "Mission integration milestones proceed on schedule at Sriharikota."
-          ]
+            "SEBI issued the Advertisement Code for Online Bond Platform Providers (OBPPs).",
+            "Issued multiple recovery certificates, attachment notices, and amended Foreign Portfolio Investors (FPI) Regulations."
+          ],
+          "examTip": "SEBI regulates the securities market in India and operates under the SEBI Act, 1992."
         }
       ]
     },
@@ -54,27 +62,20 @@
       "accentHex": "#0284c7",
       "items": [
         {
-          "headline": "Reserve Bank of India (RBI) Regulatory Focus",
+          "headline": "Digital Banking Channels Authorisation Amendment Directions Issued",
           "bullets": [
-            "Key policy tools to remember: Repo Rate, SDF (Standing Deposit Facility), MSF, CRR, and SLR.",
-            "Priority Sector Lending (PSL) norm for domestic SCBs stands at 40% of ANBC or CEOBE (whichever is higher).",
-            "Deposit Insurance coverage under DICGC covers up to Rs. 5 lakh per depositor per bank (principal + interest)."
+            "RBI issued amendment directions for Digital Banking Channels Authorisation across Commercial Banks, Small Finance Banks, Payments Banks, Regional Rural Banks, Urban and Rural Co-operative Banks.",
+            "Aimed at streamlining digital banking expansion and security compliance across diverse banking tiers."
           ],
-          "examTip": "Frequently asked in IBPS PO, SBI Clerk & RBI Grade B Prelims/Mains."
+          "examTip": "Payment banks and small finance banks are classified as differentiated banks in India."
         },
         {
-          "headline": "State Bank of India (SBI) & PSB Digital Inclusion",
+          "headline": "Money Market Operations Data Released for December 29, 2026",
           "bullets": [
-            "SBI leads domestic branch and ATM reach, integrating YONO digital journeys for retail & agri credit.",
-            "NPCI manages UPI, IMPS, RuPay, FASTag, and Bharat BillPay (BBPS) national payment systems."
-          ]
-        },
-        {
-          "headline": "SEBI, IRDAI & NABARD Key Pillars",
-          "bullets": [
-            "SEBI regulates capital markets (established 1988, statutory status 1992).",
-            "NABARD supports rural infrastructure & refinance (established 12 July 1982 on B. Sivaraman Committee recommendation)."
-          ]
+            "Overnight segment total volume stood at Rs. 6,60,377.97 crore with a weighted average rate of 5.94 percent.",
+            "Triparty Repo volume recorded Rs. 4,70,534.05 crore at a weighted average rate of 5.90 percent."
+          ],
+          "examTip": "Triparty Repo (TREP) is a type of repo contract where a third agent (CCIL) intervenes between the buyer and seller."
         }
       ]
     },
@@ -86,20 +87,12 @@
       "accentHex": "#059669",
       "items": [
         {
-          "headline": "Macro Indicators Revision Sheet",
+          "headline": "T-Bill Yields and Government Borrowing Dynamics",
           "bullets": [
-            "CPI (Consumer Price Index) measures retail inflation and is published by NSO (MoSPI); RBI targets 4% (+/- 2%).",
-            "WPI (Wholesale Price Index) measures producer-level price shifts and is released by Office of Economic Adviser (DPIIT).",
-            "GST Council is chaired by the Union Finance Minister under Article 279A of the Constitution."
+            "The implicit yields for 91-day, 182-day, and 364-day Treasury bills settled around 6.09 percent to 6.71 percent.",
+            "Reflects short-term liquidity absorption trends and monetary policy stance expectations in the money market."
           ],
-          "examTip": "Always note the base year & publishing ministry for CPI vs WPI questions!"
-        },
-        {
-          "headline": "Foreign Exchange & Fiscal Metrics",
-          "bullets": [
-            "India's Forex Reserves comprise: FCA (Foreign Currency Assets), Gold, SDRs, and Reserve Tranche Position with IMF.",
-            "Primary Deficit = Fiscal Deficit minus Interest Payments."
-          ]
+          "examTip": "Treasury bills do not carry interest; they are issued at a discount and redeemed at face value."
         }
       ]
     },
@@ -111,14 +104,12 @@
       "accentHex": "#d97706",
       "items": [
         {
-          "headline": "High-Yield Flagship Schemes Quick Table",
+          "headline": "Implementation Guidelines Issued for Government Sponsored Schemes",
           "bullets": [
-            "PMJDY (Pradhan Mantri Jan Dhan Yojana): Launched 28 Aug 2014 — Ministry of Finance (Financial Inclusion).",
-            "PM-KISAN: Rs. 6,000/year in 3 equal installments — Ministry of Agriculture & Farmers Welfare.",
-            "PM Surya Ghar Muft Bijli Yojana: Supports residential rooftop solar adoption — Ministry of New & Renewable Energy.",
-            "Ayushman Bharat (PM-JAY): Rs. 5 lakh/family/year health cover — Ministry of Health & Family Welfare."
+            "RBI issued circular FIDD.CO.GSSD.BC.No.14/09.09.01/2026-27 regarding the implementation of Government Sponsored Schemes to all commercial and co-operative banks.",
+            "Focuses on credit delivery, target achievement, and priority sector lending alignment."
           ],
-          "examTip": "Schemes questions test 4 facts: Launch Year, Ministry, Benefit/Outlay, and Target Group."
+          "examTip": "FIDD stands for Financial Inclusion and Development Department within the Reserve Bank of India."
         }
       ]
     },
@@ -130,12 +121,12 @@
       "accentHex": "#7c3aed",
       "items": [
         {
-          "headline": "Global Multilateral Institutions Snapshot",
+          "headline": "Cross-Border Transactions and Customer Service Frameworks",
           "bullets": [
-            "IMF & World Bank HQ: Washington, D.C., USA (Bretton Woods Twins, 1944).",
-            "New Development Bank (NDB / BRICS Bank) HQ: Shanghai, China.",
-            "Asian Development Bank (ADB) HQ: Mandaluyong (Manila), Philippines."
-          ]
+            "RBI updated guidelines under Foreign Exchange Management Act (FEMA) for Authorised Persons regarding customer service in cross-border transactions.",
+            "Ensures seamless export and import settlements and adherence to international remittance norms."
+          ],
+          "examTip": "FEMA replaced FERA in the year 2000 and governs foreign exchange transactions in India."
         }
       ]
     },
@@ -147,14 +138,12 @@
       "accentHex": "#0d9488",
       "items": [
         {
-          "headline": "Constitutional & Statutory Bodies of India",
+          "headline": "FSDC Sub-Committee Review via Financial Stability Report",
           "bullets": [
-            "Election Commission of India: Article 324 (Constitutional body).",
-            "Finance Commission of India: Article 280 (appointed every 5 years by the President).",
-            "Comptroller and Auditor General (CAG): Article 148.",
-            "NITI Aayog: Formed 1 Jan 2015 (replaced Planning Commission); Chairperson is the Prime Minister."
+            "The Financial Stability and Development Council (FSDC) Sub-Committee reviewed macro-prudential parameters and risk factors across banks and non-banking financial companies.",
+            "The Union Finance Minister heads the apex FSDC, while the RBI Governor chairs its sub-committee."
           ],
-          "examTip": "Article numbers for EC, FC, CAG, and GST Council appear in almost every SSC/GPSC exam."
+          "examTip": "FSDC was set up in December 2010 on the recommendation of the Raghuram Rajan Committee."
         }
       ]
     },
@@ -166,12 +155,12 @@
       "accentHex": "#db2777",
       "items": [
         {
-          "headline": "Exam Tracking Checklist for Rankings & Sports",
+          "headline": "SEBI Amends Employees' Service Regulations and FPI Norms",
           "bullets": [
-            "For every Global Index, always record 3 facts: India's Rank, #1 Country, and Publishing Organization.",
-            "For every Appointment, note the exact successor name + institution HQ.",
-            "For major Sports Tournaments, note Winner, Runner-Up, Host Venue, and Next Edition Year."
-          ]
+            "SEBI notified the Employees' Service (Third Amendment) Regulations, 2026.",
+            "Carried out comprehensive amendments to Foreign Portfolio Investors (FPI) Regulations, 2019."
+          ],
+          "examTip": "FPI allows global investors to purchase stocks and other financial assets in foreign countries."
         }
       ]
     },
@@ -183,15 +172,12 @@
       "accentHex": "#ea580c",
       "items": [
         {
-          "headline": "Key Institution Founding Years & Headquarters",
+          "headline": "Understanding Variable Rate Repo (VRR) and LAF",
           "bullets": [
-            "RBI: Founded 1 April 1935 (Act 1934), Nationalised 1 Jan 1949 | HQ: Mumbai.",
-            "SBI: Imperial Bank converted to SBI on 1 July 1955 | HQ: Mumbai.",
-            "ISRO: Founded 15 August 1969 | HQ: Bengaluru.",
-            "DRDO: Founded 1958 | HQ: New Delhi.",
-            "SIDBI: Founded 2 April 1990 | HQ: Lucknow."
+            "The Liquidity Adjustment Facility (LAF) comprises Repo and Reverse Repo operations conducted by the RBI.",
+            "VRR auctions are deployed when the central bank wants to manage liquidity more flexibly than fixed-rate repo windows."
           ],
-          "examTip": "Notice SIDBI's HQ is Lucknow (common trick option vs Mumbai/New Delhi!)."
+          "examTip": "Repo rate is the rate at which the central bank lends money to commercial banks in the event of any shortfall of funds."
         }
       ]
     }
@@ -199,38 +185,63 @@
   "quiz": [
     {
       "id": "dpq_1",
-      "question": "Which Article of the Indian Constitution provides for the GST Council?",
-      "options": ["Article 263", "Article 279A", "Article 280", "Article 324"],
+      "question": "The Financial Stability Report (FSR) is published by which institution?",
+      "options": [
+        "SEBI",
+        "Reserve Bank of India",
+        "NITI Aayog",
+        "Ministry of Finance"
+      ],
       "answerIndex": 1,
-      "explanation": "Article 279A establishes the GST Council, chaired by the Union Finance Minister."
+      "explanation": "The RBI releases the Financial Stability Report biannually to assess the resilience of the Indian financial system."
     },
     {
       "id": "dpq_2",
-      "question": "Where is the headquarters of SIDBI (Small Industries Development Bank of India)?",
-      "options": ["Mumbai", "New Delhi", "Lucknow", "Hyderabad"],
+      "question": "What was the notified amount for the 14-day Variable Rate Repo (VRR) auction conducted by the RBI on December 30, 2026?",
+      "options": [
+        "Rs. 50,000 crore",
+        "Rs. 1,00,000 crore",
+        "Rs. 1,50,000 crore",
+        "Rs. 2,00,000 crore"
+      ],
       "answerIndex": 2,
-      "explanation": "SIDBI was founded on 2 April 1990 and is headquartered in Lucknow, Uttar Pradesh."
+      "explanation": "The RBI conducted the 14-day VRR auction for a notified amount of Rs. 1,50,000 crore."
     },
     {
       "id": "dpq_3",
-      "question": "What is the maximum DICGC deposit insurance coverage per depositor per bank?",
-      "options": ["Rs. 1 Lakh", "Rs. 2 Lakh", "Rs. 5 Lakh", "Rs. 10 Lakh"],
+      "question": "Which of the following instruments is NOT a money market instrument in India?",
+      "options": [
+        "Treasury Bills",
+        "Certificate of Deposit",
+        "Dated Government Securities",
+        "Commercial Paper"
+      ],
       "answerIndex": 2,
-      "explanation": "DICGC insures up to Rs. 5 lakh (principal + interest combined) per depositor per bank."
+      "explanation": "Dated Government Securities are long-term debt instruments, whereas T-Bills, CDs, and CPs are money market instruments."
     },
     {
       "id": "dpq_4",
-      "question": "NABARD was established in 1982 on the recommendation of which committee?",
-      "options": ["Narasimham Committee", "B. Sivaraman Committee", "Urjit Patel Committee", "Rangarajan Committee"],
+      "question": "Who chairs the Sub-Committee of the Financial Stability and Development Council (FSDC)?",
+      "options": [
+        "Union Finance Minister",
+        "Governor of the Reserve Bank of India",
+        "Chief Economic Advisor",
+        "SEBI Chairman"
+      ],
       "answerIndex": 1,
-      "explanation": "NABARD (12 July 1982) was formed on the B. Sivaraman Committee (CRAFICARD) recommendation."
+      "explanation": "The Governor of the Reserve Bank of India chairs the FSDC Sub-Committee, while the apex FSDC is chaired by the Finance Minister."
     },
     {
       "id": "dpq_5",
-      "question": "What is the standard Priority Sector Lending (PSL) target for domestic Scheduled Commercial Banks?",
-      "options": ["25%", "32%", "40%", "50%"],
-      "answerIndex": 2,
-      "explanation": "Domestic SCBs must lend 40% of ANBC or CEOBE (whichever is higher) to priority sectors."
+      "question": "What does OBPP stand for in the context of recent SEBI guidelines and advertisements code?",
+      "options": [
+        "Online Bond Platform Providers",
+        "Open Banking Payment Protocol",
+        "Overseas Borrowing Portfolio Procedures",
+        "Optional Business Plan Policy"
+      ],
+      "answerIndex": 0,
+      "explanation": "OBPP stands for Online Bond Platform Providers, for which SEBI issued an advertisement code."
     }
   ]
 }
