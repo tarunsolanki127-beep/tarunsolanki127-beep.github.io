@@ -1,9 +1,9 @@
 {
-  "id": "dp_2026_12_30",
-  "isoDate": "2026-12-30",
-  "dateLabel": "30 Dec 2026",
+  "id": "dp_2027_01_01",
+  "isoDate": "2027-01-01",
+  "dateLabel": "1 Jan 2027",
   "windowLabel": "1:00 AM – 12:00 PM IST",
-  "issueTag": "Morning Exam Digest - 30 Dec 2026",
+  "issueTag": "Morning Exam Digest - 1 Jan 2027",
   "sections": [
     {
       "id": "headlines",
@@ -13,44 +13,44 @@
       "accentHex": "#4f46e5",
       "items": [
         {
-          "headline": "RBI Releases Financial Stability Report (December 2026)",
+          "headline": "SEBI Special Court Secure Convictions in Prosecution Proceedings",
           "bullets": [
-            "The Reserve Bank of India released the December 2026 edition of the Financial Stability Report (FSR).",
-            "Reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) on financial system resilience."
+            "The Special Court under SEBI has secured significant convictions in ongoing market prosecution cases.",
+            "Strenthens regulatory oversight and enforcement powers of the capital market watchdog against securities fraud."
           ],
-          "examTip": "Remember that the FSR is published biannually by the RBI and assesses systemic risks to the Indian financial sector."
+          "examTip": "Important for SEBI Grade A legal and general stream current affairs."
         },
         {
-          "headline": "RBI Conducts 14-day Variable Rate Repo (VRR) Auction",
+          "headline": "SEBI Announces Removal of Additional Disclosure Framework",
           "bullets": [
-            "RBI conducted a 14-day VRR auction for a notified amount of Rs. 1,50,000 crore on December 30, 2026.",
-            "Total bids received and allotted stood at Rs. 84,625 crore at a cut-off and weighted average rate of 6.01 percent."
+            "Market regulator SEBI has officially issued an order regarding the removal of the Additional Disclosure Framework.",
+            "Aims to streamline compliance requirements for listed entities and market participants."
           ],
-          "examTip": "VRR auctions are liquidity management tools used by the RBI to absorb or inject liquidity from the banking system."
+          "examTip": "Key regulatory update for banking and financial market exams (RBI/SEBI)."
         },
         {
-          "headline": "Treasury Bills Auction Results Released by RBI",
+          "headline": "Adjudication and Inspection Orders Issued for Finvasia Securities",
           "bullets": [
-            "RBI published auction results for 91-Day, 182-Day, and 364-Day T-Bills with notified amounts of Rs. 8,000 cr, Rs. 8,000 cr, and Rs. 7,000 cr respectively.",
-            "Implicit yields at cut-off prices were recorded at 6.0870 percent (91-Day), 6.6192 percent (182-Day), and 6.7087 percent (364-Day)."
+            "SEBI released adjudication orders following the thematic inspection of Finvasia Securities Private Limited.",
+            "Focuses on adherence to operational guidelines and broker compliance norms."
           ],
-          "examTip": "T-Bills are short-term money market instruments issued by the Government of India and managed by the RBI."
+          "examTip": "Remember SEBI's mandate includes broker inspection and investor protection."
         },
         {
-          "headline": "RBI Imposes Monetary Penalties on Multiple Co-operative Banks",
+          "headline": "Front Running Investigations Lead to New Adjudication and Settlement Orders",
           "bullets": [
-            "Penalties imposed on Shri Chatrapati Shivaji Maharaj Sahakari Bank (Rs. 15 lakh), Sree Harihareshwara Urban Co-operative Bank (Rs. 10 lakh).",
-            "Penalties also levied on Aroodh Jyoti Pattana Sahakara Bank (Rs. 5 lakh) and The Belagavi District Central Co-operative Bank (Rs. 35 lakh) for statutory non-compliances."
+            "SEBI passed orders in the investigation of front running involving entities linked to JHP Securities Private Limited.",
+            "Involves multiple individuals including Navnit Gadoya, Surbhi Aggarwal, Sudhanshu Aggarwal, and Hemang Shah."
           ],
-          "examTip": "Co-operative banks in India are regulated by RBI under the Banking Regulation Act, 1949 (As Applicable to Co-operative Societies)."
+          "examTip": "Front running is an illegal practice where a broker trades based on advance knowledge of pending large orders."
         },
         {
-          "headline": "SEBI Issues New Regulatory Frameworks and Recovery Notices",
+          "headline": "Recovery Proceedings and General Remittances Issued Against Defaulters",
           "bullets": [
-            "SEBI issued the Advertisement Code for Online Bond Platform Providers (OBPPs).",
-            "Issued multiple recovery certificates, attachment notices, and amended Foreign Portfolio Investors (FPI) Regulations."
+            "General Remittance notices issued against defaulters like Ms. Arihant Securities in the Betala Global Securities case.",
+            "Carried out under Recovery Certificates to enforce financial penalties and dues."
           ],
-          "examTip": "SEBI regulates the securities market in India and operates under the SEBI Act, 1992."
+          "examTip": "Understand that SEBI has powers of a civil court for recovery of penalties."
         }
       ]
     },
@@ -62,20 +62,12 @@
       "accentHex": "#0284c7",
       "items": [
         {
-          "headline": "Digital Banking Channels Authorisation Amendment Directions Issued",
+          "headline": "SEBI Recovery and Defaulter Remittance Actions",
           "bullets": [
-            "RBI issued amendment directions for Digital Banking Channels Authorisation across Commercial Banks, Small Finance Banks, Payments Banks, Regional Rural Banks, Urban and Rural Co-operative Banks.",
-            "Aimed at streamlining digital banking expansion and security compliance across diverse banking tiers."
+            "General Remittance dated 31.12.2026 issued against Ms. Arihant Securities under Recovery Certificate No. 9309 of 2026.",
+            "Action underscores strict enforcement of financial obligations and recovery mechanisms in securities markets."
           ],
-          "examTip": "Payment banks and small finance banks are classified as differentiated banks in India."
-        },
-        {
-          "headline": "Money Market Operations Data Released for December 29, 2026",
-          "bullets": [
-            "Overnight segment total volume stood at Rs. 6,60,377.97 crore with a weighted average rate of 5.94 percent.",
-            "Triparty Repo volume recorded Rs. 4,70,534.05 crore at a weighted average rate of 5.90 percent."
-          ],
-          "examTip": "Triparty Repo (TREP) is a type of repo contract where a third agent (CCIL) intervenes between the buyer and seller."
+          "examTip": "Important for banking awareness regarding regulatory recovery mechanisms."
         }
       ]
     },
@@ -87,12 +79,12 @@
       "accentHex": "#059669",
       "items": [
         {
-          "headline": "T-Bill Yields and Government Borrowing Dynamics",
+          "headline": "Streamlining Market Compliance and FPI Disclosures",
           "bullets": [
-            "The implicit yields for 91-day, 182-day, and 364-day Treasury bills settled around 6.09 percent to 6.71 percent.",
-            "Reflects short-term liquidity absorption trends and monetary policy stance expectations in the money market."
+            "Settlement orders passed concerning delays in intimation changes by Foreign Portfolio Investors (FPI QSF).",
+            "Removal of Additional Disclosure Framework aids in easing operational friction for market intermediaries."
           ],
-          "examTip": "Treasury bills do not carry interest; they are issued at a discount and redeemed at face value."
+          "examTip": "FPI regulations are framed under SEBI (Foreign Portfolio Investors) Regulations, 2014."
         }
       ]
     },
@@ -104,12 +96,12 @@
       "accentHex": "#d97706",
       "items": [
         {
-          "headline": "Implementation Guidelines Issued for Government Sponsored Schemes",
+          "headline": "Strengthening Capital Market Governance and Judicial Oversight",
           "bullets": [
-            "RBI issued circular FIDD.CO.GSSD.BC.No.14/09.09.01/2026-27 regarding the implementation of Government Sponsored Schemes to all commercial and co-operative banks.",
-            "Focuses on credit delivery, target achievement, and priority sector lending alignment."
+            "Special Court convictions highlight India's robust judicial framework for financial crimes.",
+            "Coordinated regulatory and judicial response to protect retail investors."
           ],
-          "examTip": "FIDD stands for Financial Inclusion and Development Department within the Reserve Bank of India."
+          "examTip": "Special Courts for SEBI cases are established under Section 15JC of the SEBI Act, 1992."
         }
       ]
     },
@@ -121,12 +113,12 @@
       "accentHex": "#7c3aed",
       "items": [
         {
-          "headline": "Cross-Border Transactions and Customer Service Frameworks",
+          "headline": "Global Portfolio Investments and Regulatory Harmonization",
           "bullets": [
-            "RBI updated guidelines under Foreign Exchange Management Act (FEMA) for Authorised Persons regarding customer service in cross-border transactions.",
-            "Ensures seamless export and import settlements and adherence to international remittance norms."
+            "Settlement orders involving FPIs reflect alignment with international reporting standards and timely disclosures.",
+            "Ensures transparency for cross-border capital inflows into Indian markets."
           ],
-          "examTip": "FEMA replaced FERA in the year 2000 and governs foreign exchange transactions in India."
+          "examTip": "FPI investments are crucial indicators of foreign capital trends in the Indian economy."
         }
       ]
     },
@@ -138,12 +130,12 @@
       "accentHex": "#0d9488",
       "items": [
         {
-          "headline": "FSDC Sub-Committee Review via Financial Stability Report",
+          "headline": "SEBI's Multipronged Regulatory Actions: Inspections and Appeals",
           "bullets": [
-            "The Financial Stability and Development Council (FSDC) Sub-Committee reviewed macro-prudential parameters and risk factors across banks and non-banking financial companies.",
-            "The Union Finance Minister heads the apex FSDC, while the RBI Governor chairs its sub-committee."
+            "Numerous statutory appeals handled by the appellate framework (including appeals by Dhiraj Pal, Sushant Kadam, Tushar Mittal, and others).",
+            "Thematic inspections of brokers like Finvasia Securities ensure systemic integrity."
           ],
-          "examTip": "FSDC was set up in December 2010 on the recommendation of the Raghuram Rajan Committee."
+          "examTip": "SEBI was established on April 12, 1992, in accordance with the provisions of the SEBI Act, 1992."
         }
       ]
     },
@@ -155,12 +147,12 @@
       "accentHex": "#db2777",
       "items": [
         {
-          "headline": "SEBI Amends Employees' Service Regulations and FPI Norms",
+          "headline": "Market Intermediaries and Appellate Filings",
           "bullets": [
-            "SEBI notified the Employees' Service (Third Amendment) Regulations, 2026.",
-            "Carried out comprehensive amendments to Foreign Portfolio Investors (FPI) Regulations, 2019."
+            "Appellate mechanism records filings from multiple market participants challenging adjudication orders.",
+            "Demonstrates robust legal recourse available within India's financial regulatory architecture."
           ],
-          "examTip": "FPI allows global investors to purchase stocks and other financial assets in foreign countries."
+          "examTip": "Appeals against SEBI orders lie before the Securities Appellate Tribunal (SAT)."
         }
       ]
     },
@@ -172,12 +164,12 @@
       "accentHex": "#ea580c",
       "items": [
         {
-          "headline": "Understanding Variable Rate Repo (VRR) and LAF",
+          "headline": "Understanding Securities Market Regulators and Legal Frameworks",
           "bullets": [
-            "The Liquidity Adjustment Facility (LAF) comprises Repo and Reverse Repo operations conducted by the RBI.",
-            "VRR auctions are deployed when the central bank wants to manage liquidity more flexibly than fixed-rate repo windows."
+            "Headquarters of SEBI: Mumbai, Maharashtra.",
+            "Current role of SEBI: Protecting the interests of investors in securities and promoting the development of the securities market."
           ],
-          "examTip": "Repo rate is the rate at which the central bank lends money to commercial banks in the event of any shortfall of funds."
+          "examTip": "Static GK staple: SEBI's first chairman was G. V. Ramakrishna."
         }
       ]
     }
@@ -185,63 +177,63 @@
   "quiz": [
     {
       "id": "dpq_1",
-      "question": "The Financial Stability Report (FSR) is published by which institution?",
+      "question": "Under which section of the SEBI Act, 1992 are Special Courts established to try offences under the Act?",
       "options": [
-        "SEBI",
-        "Reserve Bank of India",
-        "NITI Aayog",
-        "Ministry of Finance"
+        "Section 15JC",
+        "Section 12A",
+        "Section 11B",
+        "Section 30"
       ],
-      "answerIndex": 1,
-      "explanation": "The RBI releases the Financial Stability Report biannually to assess the resilience of the Indian financial system."
+      "answerIndex": 0,
+      "explanation": "Section 15JC of the SEBI Act, 1992 provides for the establishment of Special Courts for speedy trial of offences."
     },
     {
       "id": "dpq_2",
-      "question": "What was the notified amount for the 14-day Variable Rate Repo (VRR) auction conducted by the RBI on December 30, 2026?",
+      "question": "Where is the headquarters of the Securities and Exchange Board of India (SEBI) located?",
       "options": [
-        "Rs. 50,000 crore",
-        "Rs. 1,00,000 crore",
-        "Rs. 1,50,000 crore",
-        "Rs. 2,00,000 crore"
+        "New Delhi",
+        "Mumbai",
+        "Bengaluru",
+        "Chennai"
       ],
-      "answerIndex": 2,
-      "explanation": "The RBI conducted the 14-day VRR auction for a notified amount of Rs. 1,50,000 crore."
+      "answerIndex": 1,
+      "explanation": "SEBI's headquarters is located in Mumbai, Maharashtra."
     },
     {
       "id": "dpq_3",
-      "question": "Which of the following instruments is NOT a money market instrument in India?",
+      "question": "An appeal against an order passed by the Adjudicating Officer of SEBI generally lies before which authority?",
       "options": [
-        "Treasury Bills",
-        "Certificate of Deposit",
-        "Dated Government Securities",
-        "Commercial Paper"
+        "Supreme Court of India",
+        "Reserve Bank of India",
+        "Securities Appellate Tribunal (SAT)",
+        "Delhi High Court"
       ],
       "answerIndex": 2,
-      "explanation": "Dated Government Securities are long-term debt instruments, whereas T-Bills, CDs, and CPs are money market instruments."
+      "explanation": "Any person aggrieved by an order of SEBI or its Adjudicating Officer can appeal to the Securities Appellate Tribunal (SAT)."
     },
     {
       "id": "dpq_4",
-      "question": "Who chairs the Sub-Committee of the Financial Stability and Development Council (FSDC)?",
+      "question": "What is 'front running', a practice often investigated by SEBI?",
       "options": [
-        "Union Finance Minister",
-        "Governor of the Reserve Bank of India",
-        "Chief Economic Advisor",
-        "SEBI Chairman"
+        "Trading ahead of a large client's order to take advantage of the impending price movement",
+        "Delaying disclosures of financial results beyond the statutory deadline",
+        "Failing to register as a Foreign Portfolio Investor",
+        "Arbitrage trading between two international stock exchanges"
       ],
-      "answerIndex": 1,
-      "explanation": "The Governor of the Reserve Bank of India chairs the FSDC Sub-Committee, while the apex FSDC is chaired by the Finance Minister."
+      "answerIndex": 0,
+      "explanation": "Front running involves trading in securities ahead of a pending bulk or institutional order to profit from expected price changes."
     },
     {
       "id": "dpq_5",
-      "question": "What does OBPP stand for in the context of recent SEBI guidelines and advertisements code?",
+      "question": "In which year was SEBI given statutory powers through the enactment of the SEBI Act?",
       "options": [
-        "Online Bond Platform Providers",
-        "Open Banking Payment Protocol",
-        "Overseas Borrowing Portfolio Procedures",
-        "Optional Business Plan Policy"
+        "1988",
+        "1992",
+        "1995",
+        "2000"
       ],
-      "answerIndex": 0,
-      "explanation": "OBPP stands for Online Bond Platform Providers, for which SEBI issued an advertisement code."
+      "answerIndex": 1,
+      "explanation": "SEBI was established in 1988 as a non-statutory body and was given statutory powers on April 12, 1992, through the SEBI Act."
     }
   ]
 }

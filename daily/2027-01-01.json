@@ -1,0 +1,239 @@
+{
+  "id": "dp_2027_01_01",
+  "isoDate": "2027-01-01",
+  "dateLabel": "1 Jan 2027",
+  "windowLabel": "1:00 AM – 12:00 PM IST",
+  "issueTag": "Morning Exam Digest - 1 Jan 2027",
+  "sections": [
+    {
+      "id": "headlines",
+      "number": 1,
+      "title": "Top 5 Morning Headlines",
+      "shortLabel": "Headlines",
+      "accentHex": "#4f46e5",
+      "items": [
+        {
+          "headline": "SEBI Special Court Secure Convictions in Prosecution Proceedings",
+          "bullets": [
+            "The Special Court under SEBI has secured significant convictions in ongoing market prosecution cases.",
+            "Strenthens regulatory oversight and enforcement powers of the capital market watchdog against securities fraud."
+          ],
+          "examTip": "Important for SEBI Grade A legal and general stream current affairs."
+        },
+        {
+          "headline": "SEBI Announces Removal of Additional Disclosure Framework",
+          "bullets": [
+            "Market regulator SEBI has officially issued an order regarding the removal of the Additional Disclosure Framework.",
+            "Aims to streamline compliance requirements for listed entities and market participants."
+          ],
+          "examTip": "Key regulatory update for banking and financial market exams (RBI/SEBI)."
+        },
+        {
+          "headline": "Adjudication and Inspection Orders Issued for Finvasia Securities",
+          "bullets": [
+            "SEBI released adjudication orders following the thematic inspection of Finvasia Securities Private Limited.",
+            "Focuses on adherence to operational guidelines and broker compliance norms."
+          ],
+          "examTip": "Remember SEBI's mandate includes broker inspection and investor protection."
+        },
+        {
+          "headline": "Front Running Investigations Lead to New Adjudication and Settlement Orders",
+          "bullets": [
+            "SEBI passed orders in the investigation of front running involving entities linked to JHP Securities Private Limited.",
+            "Involves multiple individuals including Navnit Gadoya, Surbhi Aggarwal, Sudhanshu Aggarwal, and Hemang Shah."
+          ],
+          "examTip": "Front running is an illegal practice where a broker trades based on advance knowledge of pending large orders."
+        },
+        {
+          "headline": "Recovery Proceedings and General Remittances Issued Against Defaulters",
+          "bullets": [
+            "General Remittance notices issued against defaulters like Ms. Arihant Securities in the Betala Global Securities case.",
+            "Carried out under Recovery Certificates to enforce financial penalties and dues."
+          ],
+          "examTip": "Understand that SEBI has powers of a civil court for recovery of penalties."
+        }
+      ]
+    },
+    {
+      "id": "rbi_banking",
+      "number": 2,
+      "title": "RBI, Banking & Finance",
+      "shortLabel": "RBI / Bank",
+      "accentHex": "#0284c7",
+      "items": [
+        {
+          "headline": "SEBI Recovery and Defaulter Remittance Actions",
+          "bullets": [
+            "General Remittance dated 31.12.2026 issued against Ms. Arihant Securities under Recovery Certificate No. 9309 of 2026.",
+            "Action underscores strict enforcement of financial obligations and recovery mechanisms in securities markets."
+          ],
+          "examTip": "Important for banking awareness regarding regulatory recovery mechanisms."
+        }
+      ]
+    },
+    {
+      "id": "economy",
+      "number": 3,
+      "title": "Economy & Markets",
+      "shortLabel": "Economy",
+      "accentHex": "#059669",
+      "items": [
+        {
+          "headline": "Streamlining Market Compliance and FPI Disclosures",
+          "bullets": [
+            "Settlement orders passed concerning delays in intimation changes by Foreign Portfolio Investors (FPI QSF).",
+            "Removal of Additional Disclosure Framework aids in easing operational friction for market intermediaries."
+          ],
+          "examTip": "FPI regulations are framed under SEBI (Foreign Portfolio Investors) Regulations, 2014."
+        }
+      ]
+    },
+    {
+      "id": "national_schemes",
+      "number": 4,
+      "title": "National News & Government Schemes",
+      "shortLabel": "Schemes",
+      "accentHex": "#d97706",
+      "items": [
+        {
+          "headline": "Strengthening Capital Market Governance and Judicial Oversight",
+          "bullets": [
+            "Special Court convictions highlight India's robust judicial framework for financial crimes.",
+            "Coordinated regulatory and judicial response to protect retail investors."
+          ],
+          "examTip": "Special Courts for SEBI cases are established under Section 15JC of the SEBI Act, 1992."
+        }
+      ]
+    },
+    {
+      "id": "international",
+      "number": 5,
+      "title": "International Affairs",
+      "shortLabel": "World",
+      "accentHex": "#7c3aed",
+      "items": [
+        {
+          "headline": "Global Portfolio Investments and Regulatory Harmonization",
+          "bullets": [
+            "Settlement orders involving FPIs reflect alignment with international reporting standards and timely disclosures.",
+            "Ensures transparency for cross-border capital inflows into Indian markets."
+          ],
+          "examTip": "FPI investments are crucial indicators of foreign capital trends in the Indian economy."
+        }
+      ]
+    },
+    {
+      "id": "institutions",
+      "number": 6,
+      "title": "Major Institutions & Committees",
+      "shortLabel": "Institutions",
+      "accentHex": "#0d9488",
+      "items": [
+        {
+          "headline": "SEBI's Multipronged Regulatory Actions: Inspections and Appeals",
+          "bullets": [
+            "Numerous statutory appeals handled by the appellate framework (including appeals by Dhiraj Pal, Sushant Kadam, Tushar Mittal, and others).",
+            "Thematic inspections of brokers like Finvasia Securities ensure systemic integrity."
+          ],
+          "examTip": "SEBI was established on April 12, 1992, in accordance with the provisions of the SEBI Act, 1992."
+        }
+      ]
+    },
+    {
+      "id": "awards_sports",
+      "number": 7,
+      "title": "Awards, Appointments, Sports & Indices",
+      "shortLabel": "Awards",
+      "accentHex": "#db2777",
+      "items": [
+        {
+          "headline": "Market Intermediaries and Appellate Filings",
+          "bullets": [
+            "Appellate mechanism records filings from multiple market participants challenging adjudication orders.",
+            "Demonstrates robust legal recourse available within India's financial regulatory architecture."
+          ],
+          "examTip": "Appeals against SEBI orders lie before the Securities Appellate Tribunal (SAT)."
+        }
+      ]
+    },
+    {
+      "id": "static_gk",
+      "number": 8,
+      "title": "Important Days & Static GK Link",
+      "shortLabel": "Static GK",
+      "accentHex": "#ea580c",
+      "items": [
+        {
+          "headline": "Understanding Securities Market Regulators and Legal Frameworks",
+          "bullets": [
+            "Headquarters of SEBI: Mumbai, Maharashtra.",
+            "Current role of SEBI: Protecting the interests of investors in securities and promoting the development of the securities market."
+          ],
+          "examTip": "Static GK staple: SEBI's first chairman was G. V. Ramakrishna."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "dpq_1",
+      "question": "Under which section of the SEBI Act, 1992 are Special Courts established to try offences under the Act?",
+      "options": [
+        "Section 15JC",
+        "Section 12A",
+        "Section 11B",
+        "Section 30"
+      ],
+      "answerIndex": 0,
+      "explanation": "Section 15JC of the SEBI Act, 1992 provides for the establishment of Special Courts for speedy trial of offences."
+    },
+    {
+      "id": "dpq_2",
+      "question": "Where is the headquarters of the Securities and Exchange Board of India (SEBI) located?",
+      "options": [
+        "New Delhi",
+        "Mumbai",
+        "Bengaluru",
+        "Chennai"
+      ],
+      "answerIndex": 1,
+      "explanation": "SEBI's headquarters is located in Mumbai, Maharashtra."
+    },
+    {
+      "id": "dpq_3",
+      "question": "An appeal against an order passed by the Adjudicating Officer of SEBI generally lies before which authority?",
+      "options": [
+        "Supreme Court of India",
+        "Reserve Bank of India",
+        "Securities Appellate Tribunal (SAT)",
+        "Delhi High Court"
+      ],
+      "answerIndex": 2,
+      "explanation": "Any person aggrieved by an order of SEBI or its Adjudicating Officer can appeal to the Securities Appellate Tribunal (SAT)."
+    },
+    {
+      "id": "dpq_4",
+      "question": "What is 'front running', a practice often investigated by SEBI?",
+      "options": [
+        "Trading ahead of a large client's order to take advantage of the impending price movement",
+        "Delaying disclosures of financial results beyond the statutory deadline",
+        "Failing to register as a Foreign Portfolio Investor",
+        "Arbitrage trading between two international stock exchanges"
+      ],
+      "answerIndex": 0,
+      "explanation": "Front running involves trading in securities ahead of a pending bulk or institutional order to profit from expected price changes."
+    },
+    {
+      "id": "dpq_5",
+      "question": "In which year was SEBI given statutory powers through the enactment of the SEBI Act?",
+      "options": [
+        "1988",
+        "1992",
+        "1995",
+        "2000"
+      ],
+      "answerIndex": 1,
+      "explanation": "SEBI was established in 1988 as a non-statutory body and was given statutory powers on April 12, 1992, through the SEBI Act."
+    }
+  ]
+}
